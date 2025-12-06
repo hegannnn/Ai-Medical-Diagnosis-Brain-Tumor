@@ -9,7 +9,7 @@ __pycache__/
 # Ignore Jupyter notebook checkpoints
 .ipynb_checkpoints/
 
-# Ignore datasets (you can keep raw data locally, not on GitHub)
+# Ignore datasets 
 data/
 
 # Ignore VS Code settings
